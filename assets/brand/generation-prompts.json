@@ -1,0 +1,15 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "assets": [
+    {
+      "key": "teachers",
+      "transparent_background": true,
+      "prompt": "Use case: illustration-story. Create an original polished children's educational app welcome illustration for a Korean academy named 더배움터, but include NO TEXT anywhere. Landscape composition 3:2. Four friendly adult Korean educators gathered together as a smiling supportive team: a middle-aged academy director with round spectacles in the center, two women teachers and one man teacher beside them, waist-up or seated close together, holding a colorful storybook and small notebooks, one teacher waving hello. Clearly adult teachers, not children. Warm expressive faces, rosy cheeks, rounded simplified shapes, subtle hand-painted grain, clean dark indigo outlines, charming high-quality picture-book animation still. Soft sky blue, butter yellow, peach coral, lavender and cream palette. A few small floating stars and pencil doodles around the group. Entire group centered with generous transparent padding on all sides, no cropped heads or hands. Genuine transparent background. Friendly and joyful, looks welcoming to elementary school children, readable at small mobile size. No logos, no watermark, no photorealism, no existing copyrighted characters, no UI mockup."
+    },
+    {
+      "key": "icon",
+      "transparent_background": false,
+      "prompt": "Use case: logo-brand. Original square mobile app icon artwork for a warm Korean elementary education academy app. No lettering or words. A cheerful butter-yellow five-point star mascot with two dark indigo oval eyes, small happy smile, peach rosy cheeks, peeking up from a large open sky-blue storybook. Simple bold rounded silhouette, charming picture-book style, very subtle paper grain, clean confident dark indigo outlines. Soft warm cream solid background #FFF8EC filling the entire square, no outer frame, no rounded-square mask, no border. Single centered mascot and book occupy central 65 percent so the artwork remains readable inside Android circular icon crop. Small coral bookmark only, very few details. Modern delightful educational brand icon, emotionally warm, professional finish, no gradient-heavy 3D, no text, no watermark. 1024 by 1024 square."
+    }
+  ]
+}

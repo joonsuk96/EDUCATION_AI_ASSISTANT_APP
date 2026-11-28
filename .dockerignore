@@ -1,0 +1,14 @@
+**
+!server/
+!server/**
+!src/
+!src/server/
+!src/server/**
+!src/domain/
+!src/domain/**
+!src/app/
+!src/app/api/
+!src/app/api/grade+api.ts
+**/.env
+**/.env.*
+**/*.log

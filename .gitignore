@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# Expo application
+node_modules/
+.expo/
+dist/
+work/
+android/
+ios/
+.env*
+!.env.example
+*.apk
+*.aab
+*.jks
+*.keystore
+*.log
+expo-env.d.ts
+
+
+# Server example is safe; real server/.env stays excluded.
+!server/.env.example

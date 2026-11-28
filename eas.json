@@ -1,0 +1,20 @@
+{
+  "cli": {
+    "version": ">=27.2.0"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "personal": {
+      "distribution": "internal",
+      "environment": "production",
+      "android": {
+        "buildType": "apk"
+      },
+      "developmentClient": false,
+      "node": "24.22.1"
+    }
+  }
+}

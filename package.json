@@ -1,0 +1,53 @@
+{
+  "name": "academy-mate",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "node scripts/android-windows.cjs",
+    "web": "expo start --web",
+    "lint": "expo lint",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "postinstall": "node scripts/fix-expo-drive-root.cjs",
+    "server": "node --env-file-if-exists=server/.env server/index.mjs",
+    "server:token": "node -e \"console.log(require('node:crypto').randomBytes(32).toString('hex'))\"",
+    "hosting:export": "expo export --platform web",
+    "hosting:deploy": "npx eas-cli@latest deploy --environment production --prod",
+    "apk:build": "npx eas-cli@latest build --platform android --profile personal",
+    "eas-build-post-install": "node scripts/check-release-config.cjs"
+  },
+  "dependencies": {
+    "expo": "58.0.21",
+    "expo-camera": "58.0.14",
+    "expo-constants": "58.0.14",
+    "expo-crypto": "58.0.7",
+    "expo-dev-client": "58.0.17",
+    "expo-document-picker": "58.0.4",
+    "expo-file-system": "58.0.13",
+    "expo-image-manipulator": "58.0.16",
+    "expo-image-picker": "58.0.10",
+    "expo-linking": "58.0.15",
+    "expo-router": "58.0.28",
+    "expo-secure-store": "58.0.2",
+    "expo-sharing": "58.0.21",
+    "expo-speech": "58.0.3",
+    "expo-splash-screen": "58.0.12",
+    "expo-sqlite": "58.0.14",
+    "expo-status-bar": "58.0.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "5.10.1",
+    "react-native-screens": "4.30.0",
+    "react-native-web": "0.21.4"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-expo": "58.0.4",
+    "prettier": "3.6.2",
+    "typescript": "6.0.3"
+  }
+}

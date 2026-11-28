@@ -1,0 +1,4 @@
+export const MAX_EXAM_PHOTOS = 8;
+export const MAX_PHOTO_BASE64_LENGTH = 8_500_000;
+export const MAX_EXAM_BASE64_LENGTH = 23_000_000;
+export const MAX_GRADE_BODY_BYTES = 24_000_000;
